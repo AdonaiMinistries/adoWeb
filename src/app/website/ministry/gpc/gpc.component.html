@@ -52,23 +52,21 @@
   <div class="subscribe-line mx-3" data-background-color="white">
      <div class="container">
           <h3 class="title text-dark text-md-start" style="margin-bottom: 2rem;">Upcoming Dates</h3>
-          <!--<h5 class="title text-dark text-md-start" style="margin-bottom: 2rem;">Will Be Announced Soon</h5> -->
+          <h5 class="title text-dark text-md-start" style="margin-bottom: 2rem;">Will Be Announced Soon</h5> 
 
-          <div class="text-dark mx-3 mx-md-4" *ngFor="let items of sortedArray; let i = index">
+          <!-- <div class="text-dark mx-3 mx-md-4" *ngFor="let items of sortedArray; let i = index">
             <div *ngIf="items.summary =='Global Pastors Conference'">
               <div *ngIf="i < 5" class="row" style="align-items: center;">
                   <div class="col-md-3 col-6">
                       <div class="card-plain card-form-horizontal">
                           <div class="card-content">
-                              <h5 class="text-dark" style="text-align: start; font-weight: 700;">
+                              <h5 class="text-dark" style="text-align: start; font-weight: 700;">-->
                                 <!--{{items.sdate | date:'mediumDate'}} </h5> -->
                                 
-                                 {{ items.sdate | date:'MMM d' }} – {{ items.edate | date:'d, y' }} </h5>
+                                 <!--{{ items.sdate | date:'MMM d' }} – {{ items.edate | date:'d, y' }} </h5>-->
                                <!-- {{ items.sdate | date:'MMM d' }} – {{ items.edate | date:'d, yyyy' }} </h5>-->
                                <!-- {{items.sdate | date:'mediumDate'}} </h5>-->
-                              <h5 class="text-dark" style="text-align: start; margin-bottom: 0px;">{{ items.sdate | date:'shortTime' }} </h5>
-
-                              <!--<h5 class="text-dark" style="text-align: start; margin-bottom: 0px;">{{ items.sdate | date:'shortTime' }}</h5> -->
+                              <!--<h5 class="text-dark" style="text-align: start; margin-bottom: 0px;">{{ items.sdate | date:'shortTime' }} </h5>
                           </div>
                       </div>
                   </div>
@@ -89,9 +87,9 @@
               </div>
               <hr *ngIf="i < 15"/>
             </div>
-        </div>
+        </div>-->
     </div> 
-  </div>
+  </div> 
 
   <!-- Bangalore Cost Venue Contact -->
   <div class="section" style="padding-top: 0rem; background-color:#FFE5DD;">

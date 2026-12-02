@@ -1,98 +1,100 @@
 <div class="wrapper">
   <div class="page-header page-header-small">
-      <div class="page-header-image rellax-header" data-rellax-speed="-8" style="background-image: url('assets/img/banners/ewg_banner.webp') ;">
-      </div>
+    <div class="page-header-image rellax-header" data-rellax-speed="-8" style="background-image: url('assets/img/banners/ewg_banner.webp') ;">
+    </div>
   </div>
   <div class="section" style="padding-bottom: 30px;">
-      <div class="container">
-          <div class="button-container mx-3">
-            <div class="card tagcard" style="background-color: #E5EDFF;">
-              <div class="card-body text-dark">
-                <p class="tagline">Freedom Over a Weekend</p>
-              </div>
-            </div>
+    <div class="container">
+      <div class="button-container mx-3">
+        <div class="card tagcard" style="background-color: #E5EDFF;">
+          <div class="card-body text-dark">
+            <p class="tagline">Freedom Over a Weekend</p>
           </div>
+        </div>
       </div>
+    </div>
   </div>
   <div class="container">
     <div class="row mx-3 justify-content-center">
   <!-- <div class="container" style="padding-bottom: 2rem;">
     <div class="row" style="justify-content: center;"> -->
 
-            <div class="mt-3 col-md-6">
-        <!--    <img class="img w-30 mx-auto d-block" src="assets/img/AdonaiLogo.png">  -->
-            <div class="card mx-3" style="width: fit-content;">
-                <h5 class="card-header text-center py-3"><img class="img w-25 mx-auto" src="assets/img/AdonaiLogo.png" style="width: 6rem;">Encounter with God Registration Form</h5>
-                  <div class="card-body" >
-                    <form [formGroup]='wfcForm' novalidate class="form" (ngSubmit)='saveRegistration()'>
+      <div class="mt-3 col-md-6">
+        <!--<img class="img w-30 mx-auto d-block" src="assets/img/AdonaiLogo.png">  -->
+        <div class="card mx-3" style="width: fit-content;">
+          <h5 class="card-header text-center py-3"><img class="img w-25 mx-auto" src="assets/img/AdonaiLogo.png" style="width: 6rem;">Encounter with God Registration Form</h5>
+            <div class="card-body" >
+              <form [formGroup]='wfcForm' novalidate class="form" (ngSubmit)='saveRegistration()'>
 
-                      <div class="form-row mt-5">
-                        <div class="form-group w-100" >
-                            <label class="mb-2" style="font-size: larger;">Conference</label>
-                            <!-- <h6 style="color: red;">Registrations are full for Month. Please register for NextMonth.</h6> -->
-                            <select formControlName="productinfo" class="form-control form-select" name="productinfo" id="productinfo" >
-                              <option disabled >Choose the Conference Dates</option>
-                              <!--<option value="ewgjanbangalore2025">Jan 11 to 12</option>
-                              <option value="ewgjanbangalore2026">Jan 17 to 18</option>
-                              <option value="ewgmarbangalore2026">Mar 14 to 15</option>
-                              <option value="ewgaprbangalore2026">Apr 11 to 12</option>
-                              <option value="ewgjunbangalore2026">Jun 13 to 14</option>
-                              <option value="ewgjulbangalore2026">Jul 11 to 12</option> -->
-                              <option value="ewgoctbangalore2026">Oct 10 to 11</option>
-                              <option value="ewgnovbangalore2026">Nov 14 to 15</option>
-                            </select>
-                        </div>
-                      </div>
-                      <div class="col-md-5">
-                        <div class="alert alert-danger"
-                          *ngIf="f['productinfo'].errors?.['required'] && f['productinfo'].touched">
-                          Conference Date is required!
-                        </div>
-                      </div>
+              <div class="form-row mt-5">
+                <div class="form-group w-100" >
+                  <label class="mb-2" style="font-size: larger;">Conference</label>
+                  <!--<h6 style="color: red;">Registrations are full for this Year. Please register for Next Year.</h6>-->
+                    <select formControlName="productinfo" class="form-control form-select" name="productinfo" id="productinfo">
+                      <option disabled >Choose the Conference Dates</option>
+                      <!--<option value="ewgjanbangalore2025">Jan 11 to 12</option>
+                      <option value="ewgjanbangalore2026">Jan 17 to 18</option>
+                      <option value="ewgmarbangalore2026">Mar 14 to 15</option>
+                      <option value="ewgaprbangalore2026">Apr 11 to 12</option>
+                      <option value="ewgjunbangalore2026">Jun 13 to 14</option>
+                      <option value="ewgjulbangalore2026">Jul 11 to 12</option>
+                      <option value="ewgoctbangalore2026">Oct 10 to 11</option> 
+                      <option value="ewgnovbangalore2026">Nov 14 to 15</option> -->
+                    </select>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <div class="alert alert-danger"
+                  *ngIf="f['productinfo'].errors?.['required'] && f['productinfo'].touched">
+                    Conference Date is required!
+                </div>
+              </div>
 
-                      <div class="form-row mt-5">
-                        <div class="form-group w-100" >
-                            <label class="mb-2" style="font-size: larger;">Registering as</label>
-                            <select formControlName="type" class="form-control form-select" name="type" id="type" (change)='disableAdd()'>
-                              <option value="Individual" >Individual</option>
-                              <option value="Married Couple">Married Couple</option>
-                              <option value="Family">Family</option>
-                              <option value="Group">Group</option>
-                            </select>
-                        </div>
-                      </div>
-                      <div class="col-md-5">
-                        <div class="alert alert-danger"
-                          *ngIf="f['type'].errors?.['required'] && f['type'].touched">
-                          Registration Type is required!
-                        </div>
-                      </div>
+              <div class="form-row mt-5">
+                <div class="form-group w-100" >
+                  <label class="mb-2" style="font-size: larger;">Registering as</label>
+                  <select formControlName="type" class="form-control form-select" name="type" id="type" (change)='disableAdd()'>
+                    <option value="Individual" >Individual</option>
+                    <option value="Married Couple">Married Couple</option>
+                    <option value="Family">Family</option>
+                    <option value="Group">Group</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-md-5">
+                <div class="alert alert-danger"
+                  *ngIf="f['type'].errors?.['required'] && f['type'].touched">
+                  Registration Type is required!
+                </div>
+              </div>
 
-                      <div class="form-row mt-5">
-                        <div class="form-group w-100" >
-                            <label class="mb-2" style="font-size: larger;">Type of Registration</label>
-                            <select formControlName="residential" class="form-control form-select" name="residential" id="residential">
-                              <option value="Residential">Residential</option>
-                              <option value="Non Residential">Non Residential</option>
-                            </select>
-                        </div>
-                      </div>
-                      <div class="col-md-5">
-                        <div class="alert alert-danger"
-                          *ngIf="f['residential'].errors?.['required'] && f['residential'].touched">
-                          Registration Type is required!
-                        </div>
-                      </div>
+              <div class="form-row mt-5">
+                <div class="form-group w-100" >
+                  <label class="mb-2" style="font-size: larger;">Type of Registration</label>
+                  <select formControlName="residential" class="form-control form-select" name="residential" id="residential">
+                    <option value="Residential">Residential</option>
+                    <option value="Non Residential">Non Residential</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="col-md-5">
+                <div class="alert alert-danger"
+                  *ngIf="f['residential'].errors?.['required'] && f['residential'].touched">
+                  Registration Type is required!
+                </div>
+              </div>
 
-                      <div class="form-row mt-5">
-                        <div class="form-group w-100">
-                            <label class="mb-2" style="font-size: larger;">Arrival at the venue</label>
-                            <div class="form-group w-100"  style="margin-top: 0.8rem; margin-left: 0.1rem; font-size: large;">
-                              <input formControlName='arrival' class="input100" type="datetime-local" id="arrival" name="arrival" placeholder="Date and Time of arrival">
-                            </div>
-                        </div>
-                      </div>
-                      <div class="alert alert-danger"
+              <div class="form-row mt-5">
+                <div class="form-group w-100">
+                  <label class="mb-2" style="font-size: larger;">Arrival at the venue</label>
+                  <div class="form-group w-100"  style="margin-top: 0.8rem; margin-left: 0.1rem; font-size: large;">
+                    <input formControlName='arrival' class="input100" type="datetime-local" id="arrival" name="arrival" placeholder="Date and Time of arrival">
+                  </div>
+                </div>
+              </div>
+              
+              <div class="alert alert-danger"
                           *ngIf="f['arrival'].errors?.['required'] && f['arrival'].touched">
                           Arrival details are required!
                       </div>
