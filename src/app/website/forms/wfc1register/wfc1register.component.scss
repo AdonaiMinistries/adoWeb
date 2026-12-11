@@ -7,3 +7,19 @@
 ::placeholder{
   color: grey;
 }
+
+@media (min-width: 768px) {
+  .w-md-auto {
+    width: auto !important;
+  }
+}
+
+/* Prevents iOS Safari from zooming in on form inputs when tapped */
+@media (max-width: 767px) {
+  .page-header .container,
+  .wrapper > .container {
+    padding-left: 26px !important;
+    padding-right: 26px !important;
+  }
+}
+

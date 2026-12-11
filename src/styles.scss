@@ -1,2 +1,14 @@
 /* You can add global styles to this file, and also import other style files */
 @import "bootstrap/scss/bootstrap.scss";
+input.no-spinners[type="number"]::-webkit-outer-spin-button,
+input.no-spinners[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  margin: 0 !important;
+  display: none !important;
+}
+
+input.no-spinners[type="number"] {
+  -moz-appearance: textfield !important;
+  appearance: textfield !important;
+}

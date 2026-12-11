@@ -26,6 +26,7 @@ export class Wfc1registerComponent implements OnInit, OnDestroy, AfterViewInit {
       age: null,
       city: '',
       gender: '',
+      //medical: '',
       arrivals: '',
       productinfo: '',
       residential: '',
@@ -381,4 +382,33 @@ export class Wfc1registerComponent implements OnInit, OnDestroy, AfterViewInit {
     })
   };
 
+getPersonFee(age: any): number {
+    const baseRate = this.f['residential'].value === 'Residential' ? 10000 : 6000;
+    const numericAge = Number(age);
+    if (!numericAge || numericAge <= 0) return baseRate;
+    if (numericAge <= 5) return 0; // 5 Yrs & Below (Free)
+    if (numericAge >= 6 && numericAge <= 11) return Math.round(baseRate * 0.7); // 6–11 Yrs (70% Cost)
+    return baseRate; // 12+ Yrs (Full Cost)
+  }
+
+  calculateTotalPayable(): number {
+    const count = this.registrationForm.controls.length;
+    if (this.f['paym'].value === 'Part Payment') {
+      return count * 1000; // ₹1,000 advance per person
+    }
+    return this.registrationForm.controls.reduce((sum: number, ctrl: any) => {
+      return sum + this.getPersonFee(ctrl.get('age')?.value);
+    }, 0);
+  }
+
+ onAgeInput(event: Event): void {
+  const input = event.target as HTMLInputElement;
+  const digitsOnly = input.value.replace(/\D/g, '').slice(0, 2);
+
+  if (input.value !== digitsOnly) {
+    input.value = digitsOnly;
+    // Replace `registrationForm` with your actual FormGroup property name
+    this.registrationForm.get('age')?.setValue(digitsOnly ? Number(digitsOnly) : null, { emitEvent: false });
+  }
+}
 }

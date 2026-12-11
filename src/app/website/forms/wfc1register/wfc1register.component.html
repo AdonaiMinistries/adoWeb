@@ -1,277 +1,484 @@
-<div class="wrapper">
-  <div class="page-header page-header-small">
-      <div class="page-header-image rellax-header" data-rellax-speed="-8" style="background-image: url('assets/img/banners/wfc1_banner.webp') ;">
+<div class="wrapper" style="background-color: #F3F6FC; min-height: 100vh; padding-bottom: 60px; overflow-x: hidden; width: 100%;">
+
+  <!-- Top Page Header -->
+  <div class="page-header page-header-small wfc-hero-header"
+       style="min-height: auto; height: auto; width: 100%; max-width: 100%; margin: 0; overflow: hidden; background: linear-gradient(135deg, #4A0404 0%, #7F1D1D 60%, #991B1B 100%); position: relative; display: block;">
+    <div class="page-header-image rellax-header" data-rellax-speed="-8"
+         style="background-image: url('assets/img/banners/wfc1_banner.webp'); opacity: 0.18;">
+    </div>
+
+    <div class="container text-left text-white wfc-hero-container"
+         style="position: relative; z-index: 2; max-width: 860px; padding: 130px 24px 52px 24px;">
+      
+      <!-- Registrations Open Pill -->
+      <div style="display: inline-flex; align-items: center; background-color: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.3); color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 5px 14px; border-radius: 20px; margin-bottom: 16px;">
+        <span style="height: 8px; width: 8px; background-color: #34D399; border-radius: 50%; display: inline-block; margin-right: 8px;"></span>
+        Registrations Open
       </div>
+
+      <!-- Main Title -->
+      <h2 class="text-white mb-2"
+          style="font-weight: 700; font-size: clamp(1.45rem, 4.5vw, 2.1rem); line-height: 1.25; margin-left: 0; padding-left: 0;">
+        Wholeness & Freedom Conference - Part I
+      </h2>
+
+      <!-- Schedule Line -->
+      <p class="mb-0" style="color: #FDE8E8; font-size: 0.9rem; margin-left: 0; padding-left: 0;">
+        📅 May 13th, 2027 - May 17th, 2027 | Sunday, 8:30 AM – Saturday, 8:00 PM
+      </p>
+    </div>
   </div>
-  <div class="section" style="padding-bottom: 30px;">
-      <div class="container">
-          <div class="button-container mx-3">
-            <div class="card tagcard" style="background-color: #E5EDFF;">
-              <div class="card-body text-dark">
-                <p class="tagline">Wholeness & Freedom Conference - Part 1</p>
-              </div>
+
+  <div class="container" style="max-width: 860px; margin-top: -28px; position: relative; z-index: 3; padding-left: 24px; padding-right: 24px;">
+
+    <!-- Unified 2-Column Pricing & Child Policy Card -->
+    <div class="card shadow-sm mb-4" style="border-radius: 12px; border: 1px solid #DCE4F5; background: #ffffff;">
+      <div class="card-body p-3 p-md-4" style="font-size: 0.84rem; color: #1E293B;">
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px 28px; align-items: start;">
+
+          <!-- Left Column: Registration Categories & Fees -->
+          <div style="border-right: 1px solid #E2E8F0; padding-right: 20px;">
+            <div class="font-weight-bold mb-2" style="font-size: 0.78rem; color: #475569; text-transform: uppercase; letter-spacing: 0.04em;">
+              🏷️ Registration Categories & Fees
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center py-1">
+              <span>Pre-Registration <small class="text-muted">(Non-refundable)</small></span>
+              <strong style="color: #8a1e1e;">₹1,000</strong>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center py-1" style="border-top: 1px dashed #F1F5F9;">
+              <span>Non-Residential</span>
+              <strong>₹6,000</strong>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center py-1" style="border-top: 1px dashed #F1F5F9;">
+              <span>Residential <small class="text-muted">(Stay Included)</small></span>
+              <strong>₹10,000</strong>
             </div>
           </div>
-      </div>
-  </div>
-  <!-- Form -->
-  <div class="container">
-    <div class="row mx-3 justify-content-center">
 
-            <div class="mt-3 col-md-6">
-              <!-- <img class="img w-50 mx-auto d-block" src="assets/img/AdonaiLogo.png"> -->
-            <div class="card mx-3" style="width: fit-content;">
-                <h5 class="card-header text-center py-3"><img class="img w-25 mx-auto" src="assets/img/AdonaiLogo.png" style="width: 6rem;">WFC - Part I Registration Form</h5>
-                  <div class="card-body">
-                    <form [formGroup]='wfcForm' novalidate class="form" (ngSubmit)='saveRegistration()'>
-
-                      <div class="form-row mt-3">
-                        <div class="form-group w-100" >
-                            <label class="mb-2" style="font-size: larger;">Conference</label>
-                          <!--  <p style="color: red;">Please note that the registrations for the <b>Residential</b> delegates for August Conference are closed.</p> -->
-                            <select formControlName="productinfo" class="form-control" name="productinfo" id="productinfo">
-                              <option disabled>Choose the Conference Dates</option>
-                              <!-- <option value="wfcaprbangalore2024">Apr 7 to 13 (Eng)</option> -->
-                              <!-- <option value="wfcmaybangalore2025">May 4 to 10 (Eng)</option> -->
-                              <!-- <option value="wfcjundehradun2025">Jun 8 to 14 (Eng/Hindi in Dehradun)</option> -->
-                              <!-- <option value="wfcaugbangalore2025">Aug 10 to 16 (Eng/Tamil)</option>  -->
-                               <option value="wfcmaybangalore2026">May 17 to 23 (Eng)</option>
-                               <!-- <option value="wfcaugbangalore2026">Aug 9 to 15 (Eng/Tamil)</option> -->
-                            </select>
-                        </div>
-                      </div>
-                      <div class="col-md-5">
-                        <div class="alert alert-danger"
-                          *ngIf="f['productinfo'].errors?.['required'] && f['productinfo'].touched">
-                          Conference Date is required!
-                        </div>
-                      </div>
-
-                      <div class="form-row mt-3">
-                        <div class="form-group w-100" >
-                            <label class="mb-2" style="font-size: larger;">Registering as</label>
-                            <select formControlName="type" class="form-control" name="type" id="type" (change)='disableAdd()'>
-                              <option value="Individual" >Individual</option>
-                              <option value="Married Couple">Married Couple</option>
-                              <option value="Family">Family</option>
-                              <option value="Group">Group</option>
-                            </select>
-                        </div>
-                      </div>
-                      <div class="col-md-5">
-                        <div class="alert alert-danger"
-                          *ngIf="f['type'].errors?.['required'] && f['type'].touched">
-                          Registration Type is required!
-                        </div>
-                      </div>
-
-                      <div class="form-row mt-3">
-                        <div class="form-group w-100" >
-                            <label class="mb-2" style="font-size: larger;">Type of Registration</label>
-                            <select formControlName="residential" class="form-control" name="residential" id="residential">
-                              <option value="Residential">Residential</option>
-                              <option value="Non Residential">Non Residential</option>
-                            </select>
-                        </div>
-                      </div>
-                      <div class="col-md-5">
-                        <div class="alert alert-danger"
-                          *ngIf="f['residential'].errors?.['required'] && f['residential'].touched">
-                          Registration Type is required!
-                        </div>
-                      </div>
-
-                      <div class="form-row mt-3">
-                        <div class="form-group w-100">
-                            <label class="mb-2" style="font-size: larger;">Arrival at the venue</label>
-                            <div class="form-group w-100"  style="margin-top: 0.8rem; margin-left: 0.1rem; font-size: large;">
-                              <input formControlName='arrival' class="input100" type="datetime-local" id="arrival" name="arrival" placeholder="Date and Time of arrival">
-                            </div>
-                        </div>
-                      </div>
-                      <div class="alert alert-danger"
-                          *ngIf="f['arrival'].errors?.['required'] && f['arrival'].touched">
-                          Arrival details are required!
-                      </div>
-
-                      <div class="mt-3" formArrayName="registrationForm" *ngFor="let t of registrationForm.controls; let i = index">
-
-                        <div class="row" [formGroupName]="i">
-                          <div class="col-md-4">
-                            <label class="mb-2" style="font-size: larger;">Person {{i+1}}</label>
-                          </div>
-                        </div>
-
-                        <div class="form-row">
-                          <div class="form-row mt-3">
-                            <div class="form-group w-100" [formGroupName]="i">
-                                <label class="mb-2" style="font-size: larger;">First Name</label>
-                                <input formControlName='firstname' id="{{'firstname'+i}}" type="text" class="form-control" placeholder="Enter First Name" />
-                            </div>
-                          </div>
-                        </div>
-                          <div class="col-md-5">
-                              <div class="alert alert-danger"
-                                *ngIf="registrationForm.controls[i].get('firstname').hasError('required') && registrationForm.controls[i].get('firstname').touched">
-                                First Name is required!
-                              </div>
-                          </div>
-
-
-                          <div class="form-row">
-                            <div class="form-row mt-3">
-                              <div class="form-group w-100" [formGroupName]="i">
-                                  <label class="mb-2" style="font-size: larger;">Last Name</label>
-                                  <input formControlName='lastname' id="{{'lastname'+i}}" type="text" class="form-control" placeholder="Enter Last Name" />
-                              </div>
-                            </div>
-                          </div>
-                            <div class="col-md-5">
-                                <div class="alert alert-danger"
-                                  *ngIf="registrationForm.controls[i].get('lastname').hasError('required') && registrationForm.controls[i].get('lastname').touched">
-                                  Last Name is required!
-                                </div>
-                            </div>
-
-
-                          <div class="form-row mt-3">
-                            <div class="form-group w-100" [formGroupName]="i">
-                                <label class="mb-2" style="font-size: larger;">Gender</label>
-                                <select formControlName="gender" class="form-control" name="gender" id="{{'gender'+i}}">
-                                  <option value="Male">Male</option>
-                                  <option value="Female">Female</option>
-                                </select>
-                            </div>
-                          </div>
-                          <div class="col-md-5">
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('gender').hasError('required') && registrationForm.controls[i].get('gender').touched">
-                              Gender is required!
-                            </div>
-                          </div>
-
-                          <div class="form-row mt-3">
-                            <div class="form-group w-100" [formGroupName]="i">
-                                <label class="mb-2" style="font-size: larger;">Email</label>
-                                <input formControlName='email' id="{{'email'+i}}" type="email" class="form-control" placeholder="Enter Email" />
-                            </div>
-                          </div>
-                          <div class="col-md-5">
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('email').hasError('required') && registrationForm.controls[i].get('email').touched">
-                              Email is required!
-                            </div>
-                          </div>
-
-
-                          <div class="form-row mt-3">
-                            <div class="form-group w-100" [formGroupName]="i">
-                                <label class="mb-2" style="font-size: larger;">Age</label>
-                                <input formControlName='age' id="{{'age' + i}}" type="number" class="form-control" placeholder="Enter Age" />
-                            </div>
-                          </div>
-                          <div class="col-md-5">
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('age').hasError('required') && registrationForm.controls[i].get('age').touched">
-                              Age is required!
-                            </div>
-                          </div>
-
-                          <div class="form-row mt-3">
-                            <div class="form-group w-100" [formGroupName]="i">
-                                <label class="mb-2" style="font-size: larger;">Mobile</label>
-                                <input formControlName='phone' id="{{'phone' + i}}" type="number" class="form-control" placeholder="Enter WhatsApp Mobile Number" />
-                            </div>
-                          </div>
-                          <div class="col-md-5">
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('phone').hasError('required') && registrationForm.controls[i].get('phone').touched">
-                              Mobile Number is required!
-                            </div>
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('phone').hasError('pattern') && registrationForm.controls[i].get('phone').touched">
-                              Invalid mobile number!
-                            </div>
-                          </div>
-
-                          <div class="form-row mt-3">
-                            <div class="form-group w-100" [formGroupName]="i">
-                                <label class="mb-2" style="font-size: larger;">City</label>
-                                <input formControlName='city' id="{{'city' + i}}" type="text" class="form-control" placeholder="Enter City" />
-                            </div>
-                          </div>
-                          <div class="col-md-5">
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('city').hasError('required') && registrationForm.controls[i].get('city').touched">
-                              City is required!
-                            </div>
-                            <div class="alert alert-danger"
-                              *ngIf="registrationForm.controls[i].get('city').hasError('pattern') && registrationForm.controls[i].get('city').touched">
-                              Invalid city name!
-                            </div>
-                          </div>
-
-
-
-                          <div class="col-md-6 mt-3">
-                            <button class="btn btn-danger" [disabled]="i === 0 || i === 1 || f['type'].value == 'Individual' || f['type'].value == 'Married Couple'" (click)='removePerson(i)'>Remove Person {{i+1}}</button>
-                          </div>
-                        </div>
-                  <!--    </div>  -->
-
-                  <div class="form-row mt-3">
-                    <div class="form-group w-100" >
-                        <label class="mb-2" style="font-size: larger;">Payment Type</label>
-                        <select formControlName="paym" class="form-control" name="paym" id="paym">
-                          <option value="Full Payment">Full Registration</option>
-                          <option value="Part Payment">Part Registration</option>
-                        </select>
-                    </div>
-                  </div>
-                  <div class="col-md-5">
-                    <div class="alert alert-danger"
-                      *ngIf="f['paym'].errors?.['required'] && f['paym'].touched">
-                      Payment Type is required!
-                    </div>
-                  </div>
-
-                      <div class="col-md-6 mt-3">
-                        <button class="btn btn-danger" id="add" type="button" [disabled]="isDisabled" (click)='addPerson()'>Add Another Person</button>
-                      </div>
-
-                      <div class="form-row mt-3">
-                        <!--Checkbox for agree-->
-                        <input type="checkbox" formControlName="agree" class="col-md-2" style="vertical-align: top;">
-                        <label class="checkbox col-md-10 mt-0" style="font-size: small; padding-bottom: 0.4rem;">“I hereby confirm and declare that my attendance and presence at the Wholeness and Freedom Conference, organized by Adonai Ministries, is out of my own free will, volition and sound judgement”</label>
-                        <button type="button" class="btn btn-outline-default offset-md-2" href="#" (click)="open(consent)" style="font-size: xx-small; padding: 0rem 9px; font-weight: 400;">Read More</button>
-
-                        <div class="alert alert-danger" *ngIf="f['agree'].errors?.['required'] && f['agree'].touched ">Must check in order to submit.</div>
-                    </div>
-
-                      <div class="form-row mt-3">
-                        <button class="btn btn-danger" type="submit" [disabled]="wfcForm.invalid">Submit</button>
-                      </div>
-                    </form>
-                </div>
+          <!-- Right Column: Child Pricing Policy -->
+          <div>
+            <div class="font-weight-bold mb-2" style="font-size: 0.78rem; color: #475569; text-transform: uppercase; letter-spacing: 0.04em;">
+              Child Pricing Policy
             </div>
+
+            <div class="d-flex justify-content-between align-items-center py-1">
+              <span>12+ Years</span>
+              <span class="badge" style="background: #F1F5F9; border: 1px solid #CBD5E1; color: #1E293B; font-weight: 700; font-size: 0.7rem; padding: 3px 8px;">FULL COST</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center py-1" style="border-top: 1px dashed #F1F5F9;">
+              <span>6 – 11 Years</span>
+              <span class="badge" style="background: #E5EDFF; border: 1px solid #93C5FD; color: #1E3A8A; font-weight: 700; font-size: 0.7rem; padding: 3px 8px;">70% COST</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center py-1" style="border-top: 1px dashed #F1F5F9;">
+              <span>5 Years & Below</span>
+              <span class="badge" style="background: #DCFCE7; border: 1px solid #86EFAC; color: #166534; font-weight: 700; font-size: 0.7rem; padding: 3px 8px;">FREE</span>
+            </div>
+          </div>
 
         </div>
 
-</div>
+        <!-- Bottom Footnote -->
+        <div class="text-muted font-italic mt-3 pt-2" style="font-size: 0.74rem; border-top: 1px solid #F1F5F9;">
+          *All pricing is dynamically adjusted per attendee
+        </div>
+      </div>
+    </div>
+
+    <form [formGroup]="wfcForm" novalidate (ngSubmit)="saveRegistration()">
+
+      <!-- SECTION 1: Conference & Registration Type -->
+      <div class="card shadow-sm mb-4" style="border-radius: 12px; border: 1px solid #DCE4F5; background: #ffffff;">
+        <div class="card-body p-3 p-md-4">
+
+          <div style="display: flex; align-items: center; margin-bottom: 18px;">
+            <div style="width: 32px; height: 32px; min-width: 32px; border-radius: 8px; background-color: #E5EDFF; color: #1E3A8A; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px;">
+              1
+            </div>
+            <div>
+              <h5 style="margin: 0; font-weight: 700; font-size: 1.02rem; color: #0F172A; line-height: 1.25;">Conference & Registration Type</h5>
+              <span style="font-size: 0.78rem; color: #64748B;">Select how you will be attending</span>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12 col-md-6 form-group">
+              <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569; letter-spacing: 0.03em;">Conference Event <span class="text-danger">*</span></label>
+              <select formControlName="productinfo" class="form-control" id="productinfo"
+                      style="height: 44px; border-radius: 8px; border: 1px solid #CBD5E1; color: #0F172A !important; background-color: #FFFFFF !important; font-size: 0.9rem; padding: 0 12px;">
+                <option value="" disabled>Choose the Conference Dates</option>
+                <option value="wfcmaybangalore2026">May 13th to 17th, 2027 (Eng)</option>
+              </select>
+              <small class="text-danger" *ngIf="f['productinfo'].errors?.['required'] && f['productinfo'].touched">
+                Conference Date is required!
+              </small>
+            </div>
+
+            <div class="col-12 col-md-6 form-group">
+              <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569; letter-spacing: 0.03em;">Registering As <span class="text-danger">*</span></label>
+              <select formControlName="type" class="form-control" id="type" (change)="disableAdd()"
+                      style="height: 44px; border-radius: 8px; border: 1px solid #CBD5E1; color: #0F172A !important; background-color: #FFFFFF !important; font-size: 0.9rem; padding: 0 12px;">
+                <option value="Individual">Individual (1 Person)</option>
+                <option value="Married Couple">Married Couple</option>
+                <option value="Family">Family</option>
+                <option value="Group">Group</option>
+              </select>
+              <small class="text-danger" *ngIf="f['type'].errors?.['required'] && f['type'].touched">
+                Registration Type is required!
+              </small>
+            </div>
+          </div>
+
+          <!-- Type of Registration Radio Boxes -->
+          <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569; letter-spacing: 0.03em; margin-top: 6px; display: block;">
+            Type of Registration <span class="text-danger">*</span>
+          </label>
+          <div class="row">
+            <div class="col-12 col-md-6 mb-2">
+              <label class="w-100 p-3 d-flex justify-content-between align-items-center m-0"
+                     [ngStyle]="{'border': f['residential'].value === 'Non Residential' ? '2px solid #1E3A8A' : '1px solid #CBD5E1', 'background': f['residential'].value === 'Non Residential' ? '#F0F5FF' : '#FFFFFF', 'border-radius': '10px', 'cursor': 'pointer'}">
+                <input type="radio" formControlName="residential" value="Non Residential" class="d-none">
+                <div style="padding-right: 8px;">
+                  <div style="font-weight: 700; color: #0F172A; font-size: 0.9rem;">
+                    <span [style.color]="f['residential'].value === 'Non Residential' ? '#1E3A8A' : '#94A3B8'" style="margin-right: 6px;">
+                      {{ f['residential'].value === 'Non Residential' ? '◉' : '○' }}
+                    </span>
+                    Non-Residential
+                  </div>
+                  <div style="font-size: 0.76rem; color: #64748B; margin-left: 20px;">No stay required</div>
+                </div>
+                <div style="font-weight: 700; color: #0F172A; font-size: 0.9rem; white-space: nowrap;">₹6,000 <small class="text-muted font-weight-normal">/ adult</small></div>
+              </label>
+            </div>
+
+            <div class="col-12 col-md-6 mb-2">
+              <label class="w-100 p-3 d-flex justify-content-between align-items-center m-0"
+                     [ngStyle]="{'border': f['residential'].value === 'Residential' ? '2px solid #1E3A8A' : '1px solid #CBD5E1', 'background': f['residential'].value === 'Residential' ? '#F0F5FF' : '#FFFFFF', 'border-radius': '10px', 'cursor': 'pointer'}">
+                <input type="radio" formControlName="residential" value="Residential" class="d-none">
+                <div style="padding-right: 8px;">
+                  <div style="font-weight: 700; color: #0F172A; font-size: 0.9rem;">
+                    <span [style.color]="f['residential'].value === 'Residential' ? '#1E3A8A' : '#94A3B8'" style="margin-right: 6px;">
+                      {{ f['residential'].value === 'Residential' ? '◉' : '○' }}
+                    </span>
+                    Residential
+                  </div>
+                  <div style="font-size: 0.76rem; color: #64748B; margin-left: 20px;">Includes full stay & lodging</div>
+                </div>
+                <div style="font-weight: 700; color: #0F172A; font-size: 0.9rem; white-space: nowrap;">₹10,000 <small class="text-muted font-weight-normal">/ adult</small></div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Accommodation Guidelines Callout -->
+          <div class="p-3 mt-3" style="background-color: #E5EDFF; border: 1px solid #BFDBFE; border-radius: 8px; color: #1E3A8A; font-size: 0.8rem;">
+            <div style="font-weight: 700; margin-bottom: 4px;">ⓘ Accommodation Guidelines:</div>
+            <ul class="pl-3 mb-0" style="line-height: 1.5; color: #1E293B">
+              <li>On-campus accommodation is limited and will be allocated on a first-come, first-served basis.</li>
+              <li>Once on-campus accommodation is full, additional registrants will be accommodated at nearby hotels, with transportation provided. (All rooms have queen-size beds).</li>
+              <li>Single-room accommodation is available at an additional cost at off-campus hotels.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: Primary Applicant Details -->
+      <div class="card shadow-sm mb-4" style="border-radius: 12px; border: 1px solid #DCE4F5; background: #ffffff;" formArrayName="registrationForm">
+        <div class="card-body p-3 p-md-4">
+
+          <div style="display: flex; align-items: center; margin-bottom: 18px;">
+            <div style="width: 32px; height: 32px; min-width: 32px; border-radius: 8px; background-color: #E5EDFF; color: #1E3A8A; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px;">
+              2
+            </div>
+            <div>
+              <h5 style="margin: 0; font-weight: 700; font-size: 1.02rem; color: #0F172A; line-height: 1.25;">Primary Applicant Details</h5>
+              <span style="font-size: 0.78rem; color: #64748B;">Main contact person for this booking</span>
+            </div>
+          </div>
+
+          <div *ngIf="registrationForm.controls.length > 0" [formGroupName]="0">
+            <div class="row">
+              <div class="col-12 col-sm-6 col-md-4 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">First Name <span class="text-danger">*</span></label>
+                <input formControlName="firstname" type="text" class="form-control" style="height: 42px; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                <small class="text-danger" *ngIf="registrationForm.controls[0].get('firstname')?.hasError('required') && registrationForm.controls[0].get('firstname')?.touched">
+                  First Name is required!
+                </small>
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Last Name <span class="text-danger">*</span></label>
+                <input formControlName="lastname" type="text" class="form-control" style="height: 42px; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                <small class="text-danger" *ngIf="registrationForm.controls[0].get('lastname')?.hasError('required') && registrationForm.controls[0].get('lastname')?.touched">
+                  Last Name is required!
+                </small>
+              </div>
+              
+              <div class="col-12 col-md-2 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Age <span class="text-danger">*</span></label>
+                <input formControlName="age" type="number" class="form-control" style="height: 42px; border-radius: 8px; border: 1px solid #CBD5E1;" />
+              </div>
+
+              <div class="col-12 col-md-2 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Gender <span class="text-danger">*</span></label>
+                 <select formControlName="gender" class="form-control" style="background: #fff !important; color: #0F172A !important; border-radius: 8px; border: 1px solid #CBD5E1;">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                  </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-6 col-md-3 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">City <span class="text-danger">*</span></label>
+                <input formControlName="city" type="text" class="form-control"  style="height: 42px; border-radius: 8px; border: 1px solid #CBD5E1;" />
+              </div>
+              <div class="col-12 col-sm-6 col-md-5 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Email Address <span class="text-danger">*</span></label>
+                <input formControlName="email" type="email" class="form-control"  style="height: 42px; border-radius: 8px; border: 1px solid #CBD5E1;" />
+              </div>
+              <div class="col-12 col-sm-6 col-md-3 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Contact Number <span class="text-danger">*</span></label>
+                <input formControlName="phone" type="number" class="form-control"  style="height: 42px; border-radius: 8px; border: 1px solid #CBD5E1;" />
+              </div>
+            </div>
+
+            <!-- Added Medical Details for Primary Applicant -->
+            <div class="row">
+              <div class="col-12 form-group">
+                <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Medical Details / Special Dietary / Health Notes <small class="text-muted font-weight-normal">(Optional)</small></label>
+                <input formControlName="medical" type="text" class="form-control custom-placeholder" placeholder="Mention any medical conditions, allergies or requirements" 
+                  style="height: 42px; background: #fff; border-radius: 8px; border: 1px solid #CBD5E1; font-size: 0.85rem;"/>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 3: Additional Attendees -->
+      <div class="card shadow-sm mb-4" style="border-radius: 12px; border: 1px solid #DCE4F5; background: #ffffff;" formArrayName="registrationForm">
+        <div class="card-body p-3 p-md-4">
+
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+            <div style="display: flex; align-items: center;">
+              <div style="width: 32px; height: 32px; min-width: 32px; border-radius: 8px; background-color: #E5EDFF; color: #1E3A8A; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px;">
+                3
+              </div>
+              <div>
+                <h5 style="margin: 0; font-weight: 700; font-size: 1.02rem; color: #0F172A; line-height: 1.25;">Additional Attendees</h5>
+                <span style="font-size: 0.78rem; color: #64748B;">Add group, spouse, or family members</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-sm m-0" [disabled]="isDisabled" (click)="addPerson()"
+                    style="background-color: #E5EDFF; color: #1E3A8A; border: 1px solid #BFDBFE; font-weight: 700; border-radius: 8px; padding: 8px 14px;">
+              + Add Another Person
+            </button>
+          </div>
+
+          <div *ngIf="registrationForm.controls.length <= 1" class="text-center p-3 p-md-4"
+               style="border: 1.5px dashed #CBD5E1; border-radius: 10px; background-color: #F8FAFC;">
+            <div style="font-size: 1.75rem; margin-bottom: 6px;">👥</div>
+            <p class="mb-1 font-weight-bold" style="color: #475569; font-size: 0.9rem;">No additional attendees added yet.</p>
+            <small style="color: #64748B;">Select Family, Married Couple, or Group above and click "+ Add Another Person" if registering for more than 1 person.</small>
+          </div>
+
+          <div *ngFor="let t of registrationForm.controls; let i = index">
+            <div *ngIf="i > 0" [formGroupName]="i" class="p-3 mt-3" style="background-color: #F8FAFC; border: 1px solid #DCE4F5; border-radius: 10px;">
+              <div class="d-flex justify-content-between align-items-center mb-3 pb-2 flex-wrap" style="border-bottom: 1px solid #E2E8F0; gap: 8px;">
+                <strong style="color: #1E3A8A; font-size: 0.95rem;">Person {{ i + 1 }}</strong>
+                <button type="button" class="btn btn-sm btn-danger m-0"
+                        [disabled]="i === 1 && f['type'].value == 'Married Couple'"
+                        (click)="removePerson(i)" style="border-radius: 6px;">
+                  Remove Person {{ i + 1 }}
+                </button>
+              </div>
+              <div class="row">
+                <div class="col-12 col-sm-6 col-md-4 form-group">
+                  <label class="small font-weight-bold text-muted">FIRST NAME *</label>
+                  <input formControlName="firstname" type="text" class="form-control" style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 form-group">
+                  <label class="small font-weight-bold text-muted">LAST NAME *</label>
+                  <input formControlName="lastname" type="text" class="form-control" style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                </div>
+                <div class="col-12 col-md-4 form-group">
+                  <label class="small font-weight-bold text-muted">GENDER *</label>
+                  <select formControlName="gender" class="form-control" style="background: #fff !important; color: #0F172A !important; border-radius: 8px; border: 1px solid #CBD5E1;">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                  </select>
+                </div>
+                <div class="col-md-1 form-group">
+                  <label class="small font-weight-bold text-muted">AGE *</label>
+                  <input formControlName="age" type="number" class="form-control" style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                </div>
+                <div class="col-6 col-md-3 form-group">
+                  <label class="small font-weight-bold text-muted">CITY *</label>
+                  <input formControlName="city" type="text" class="form-control" style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                </div>
+                <div class="col-12 col-sm-6 col-md-5 form-group">
+                  <label class="small font-weight-bold text-muted">EMAIL *</label>
+                  <input formControlName="email" type="email" class="form-control" style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                </div>
+                <div class="col-12 col-sm-6 col-md-3 form-group">
+                  <label class="small font-weight-bold text-muted">MOBILE *</label>
+                  <input formControlName="phone" type="number" class="form-control" style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1;" />
+                </div>
+
+                <!-- Added Medical Details for Additional Attendees -->
+                <div class="col-12 form-group mt-1">
+                  <label class="small font-weight-bold text-muted">MEDICAL DETAILS / SPECIAL DIETARY NOTES (OPTIONAL)</label>
+                  <input formControlName="medical" type="text" class="form-control custom-placeholder" placeholder="Mention any medical conditions, allergies or requirements" 
+                      style="background: #fff; border-radius: 8px; border: 1px solid #CBD5E1; font-size: 0.85rem;"/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 4: Arrival & Travel Details -->
+      <div class="card shadow-sm mb-4" style="border-radius: 12px; border: 1px solid #DCE4F5; background: #ffffff;">
+        <div class="card-body p-3 p-md-4">
+
+          <div style="display: flex; align-items: center; margin-bottom: 18px;">
+            <div style="width: 32px; height: 32px; min-width: 32px; border-radius: 8px; background-color: #E5EDFF; color: #1E3A8A; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px;">
+              4
+            </div>
+            <div>
+              <h5 style="margin: 0; font-weight: 700; font-size: 1.02rem; color: #0F172A; line-height: 1.25;">Arrival & Travel Details</h5>
+              <span style="font-size: 0.78rem; color: #64748B;">Let us know when to expect you</span>
+            </div>
+          </div>
+
+          <div class="row">
+          <!-- Expected Arrival Date & Time -->
+          <div class="col-12 form-group mb-3">
+            <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569;">Expected Arrival Date & Time <span class="text-danger">*</span></label>
+            <input formControlName="arrival" class="form-control" type="datetime-local" id="arrival"
+                   style="height: 44px; border-radius: 8px; border: 1px solid #CBD5E1; width: 100%;">
+            <small class="text-danger" *ngIf="f['arrival'].errors?.['required'] && f['arrival'].touched">
+              Arrival details are required!
+            </small>
+          </div>
+
+          <!-- Check-in Notice -->
+          <div class="col-12">
+            <div class="p-3" style="background-color: #E5EDFF; border: 1px solid #BFDBFE; border-radius: 8px;">
+              <div style="font-weight: 700; color: #1E3A8A; font-size: 0.82rem; margin-bottom: 4px;">ⓘ Check-in Notice:</div>
+                <p class="mb-0" style="font-size: 0.8rem; color: #1E293B; line-height: 1.45;">Room check-in is available from 12:00 PM onwards. Accommodation can be provided for a maximum of one night before the conference begins.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 5: Payment Option & Confirmation -->
+      <div class="card shadow-sm mb-4" style="border-radius: 12px; border: 1px solid #DCE4F5; background: #ffffff;">
+        <div class="card-body p-3 p-md-4">
+
+          <div style="display: flex; align-items: center; margin-bottom: 18px;">
+            <div style="width: 32px; height: 32px; min-width: 32px; border-radius: 8px; background-color: #E5EDFF; color: #1E3A8A; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px;">
+              5
+            </div>
+            <div>
+              <h5 style="margin: 0; font-weight: 700; font-size: 1.02rem; color: #0F172A; line-height: 1.25;">Payment Option & Confirmation</h5>
+              <span style="font-size: 0.78rem; color: #64748B;">Review total breakdown and declare</span>
+            </div>
+          </div>
+
+          <label style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #475569; display: block;">Payment Type <span class="text-danger">*</span></label>
+          <div class="row">
+            <div class="col-12 col-md-6 mb-2">
+              <label class="w-100 p-3 d-block m-0"
+                     [ngStyle]="{'border': f['paym'].value === 'Full Payment' ? '2px solid #1E3A8A' : '1px solid #CBD5E1', 'background': f['paym'].value === 'Full Payment' ? '#F0F5FF' : '#FFFFFF', 'border-radius': '10px', 'cursor': 'pointer'}">
+                <input type="radio" formControlName="paym" value="Full Payment" class="d-none">
+                <div style="font-weight: 700; color: #0F172A; font-size: 0.92rem;">
+                  <span [style.color]="f['paym'].value === 'Full Payment' ? '#1E3A8A' : '#94A3B8'" style="margin-right: 6px;">
+                    {{ f['paym'].value === 'Full Payment' ? '◉' : '○' }}
+                  </span>
+                  Full Registration
+                </div>
+                <div style="font-size: 0.78rem; color: #64748B; margin-left: 20px;">Pay complete calculated fee</div>
+              </label>
+            </div>
+
+            <div class="col-12 col-md-6 mb-2">
+              <label class="w-100 p-3 d-block m-0"
+                     [ngStyle]="{'border': f['paym'].value === 'Part Payment' ? '2px solid #1E3A8A' : '1px solid #CBD5E1', 'background': f['paym'].value === 'Part Payment' ? '#F0F5FF' : '#FFFFFF', 'border-radius': '10px', 'cursor': 'pointer'}">
+                <input type="radio" formControlName="paym" value="Part Payment" class="d-none">
+                <div style="font-weight: 700; color: #0F172A; font-size: 0.92rem;">
+                  <span [style.color]="f['paym'].value === 'Part Payment' ? '#1E3A8A' : '#94A3B8'" style="margin-right: 6px;">
+                    {{ f['paym'].value === 'Part Payment' ? '◉' : '○' }}
+                  </span>
+                  Part Registration
+                </div>
+                <div style="font-size: 0.78rem; color: #64748B; margin-left: 20px;">Pay advance (₹1,000 / person)</div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Light & Subtle Fee Summary Box -->
+          <div class="p-3 p-md-4 mt-3" style="background-color: #FAF8F8; border: 1px solid #E5D5D5; border-radius: 10px; color: #1E293B;">
+            <div class="d-flex justify-content-between align-items-center pb-2 mb-2" style="border-bottom: 1px solid #EADDDD;">
+              <small class="text-uppercase font-weight-bold" style="color: #64748B; letter-spacing: 0.04em;">Fee Summary Breakdown</small>
+              <span class="badge" style="background-color: #FFFFFF; border: 1px solid #CBD5E1; color: #334155; font-weight: 700; padding: 4px 10px; border-radius: 6px;">
+                {{ registrationForm.controls.length }} Attendee(s)
+              </span>
+            </div>
+
+            <div *ngFor="let ctrl of registrationForm.controls; let idx = index" class="d-flex justify-content-between small py-1" style="color: #334155;">
+              <span>{{ idx === 0 ? 'Primary Applicant' : 'Attendee ' + (idx + 1) }} ({{ ctrl.get('age')?.value || 0 }} yrs)</span>
+              <span class="font-weight-bold" style="color: #0F172A;">₹{{ getPersonFee(ctrl.get('age')?.value) | number }}</span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mt-3 pt-3" style="border-top: 1px solid #EADDDD;">
+              <div>
+                <span style="font-size: 1rem; font-weight: 700; color: #0F172A; display: block;">Total Payable</span>
+              </div>
+              <div style="font-size: 1.35rem; font-weight: 800; color: #8A1E1E; line-height: 1;">₹{{ calculateTotalPayable() | number }}</div>
+            </div>
+          </div>
+
+          <!-- Consent Checkbox -->
+          <div class="p-3 mt-3" style="background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px;">
+            <div style="display: flex; align-items: flex-start; gap: 10px;">
+              <input type="checkbox" formControlName="agree" id="agree" style="margin-top: 4px; cursor: pointer; flex-shrink: 0;">
+              <label for="agree" class="small mb-0" style="color: #475569; line-height: 1.5; cursor: pointer;">
+                “I hereby confirm and declare that my attendance and presence at the <strong>Wholeness & Freedom Conference - Part I</strong>, organized by Adonai Ministries, is out of my own free will, volition and sound judgement.”<br>
+                <a href="javascript:void(0)" (click)="open(consent)" style="color: #1E3A8A; font-weight: 700;">Read More</a>
+              </label>
+            </div>
+          </div>
+
+          <!-- Full-width on mobile, auto-width on desktop -->
+          <button class="btn btn-danger mt-4 px-4 py-2 font-weight-bold w-100 w-md-auto" type="submit" [disabled]="wfcForm.invalid"
+                  style="background-color: #D92B2B; border-color: #D92B2B; border-radius: 8px; letter-spacing: 0.03em; font-size: 0.9rem;">
+            ➤ SUBMIT REGISTRATION
+          </button>
+        </div>
+      </div>
+
+    </form>
+  </div>
 </div>
 
+<!-- Consent Modal -->
 <ng-template #consent let-modal>
   <div class="modal-header">
-
-      <button type="button" class="close float-end" (click)="modal.dismiss('Cross click')">
-          <span aria-hidden="true">&times;</span>
-      </button>
-      <h5 class="modal-title text-center" id="modal-consent">CONSENT DECLARATION</h5>
+    <h5 class="modal-title font-weight-bold" id="modal-consent">CONSENT DECLARATION</h5>
+    <button type="button" class="close" (click)="modal.dismiss('Cross click')">
+      <span aria-hidden="true">&times;</span>
+    </button>
   </div>
-  <div>
-      <p style="padding-left: 2rem; padding-bottom: 2rem; padding-right: 2rem; padding-top: 1rem; font-size:small;">I hereby confirm and declare that my attendance and presence at the Conference, organized by Adonai Ministries, is out of my own free will, volition and sound judgement and not under any undue influence, inducement, or by any act or representation of any kind or character.I hereby affirm that the purpose and intent of my participation in the conference is in pursuit of my personal desire to know more about the faith. It is understood by me that the teaching, preaching and sharing of information is based on the Bible and personal knowledge, and will not hold Adonai Ministries accountable, in any manner or level, any claims against the teachings imparted, which may or may not be in consonance to individual religious belief and faith.
-        <br>I hereby, undertake not to release or distribute any material or information received at the Conference available in the form of text, images, sound, audio, video, software, either in electronic or printable form without prior written approval by an authorized representative from Adonai Ministries and shall accept responsibility and be held liable for any breach thereof.<br>
-      </p>
+  <div class="modal-body">
+    <p style="font-size: small; line-height: 1.6;">
+      I hereby confirm and declare that my attendance and presence at the Conference, organized by Adonai Ministries, is out of my own free will, volition and sound judgement and not under any undue influence, inducement, or by any act or representation of any kind or character. I hereby affirm that the purpose and intent of my participation in the conference is in pursuit of my personal desire to know more about the faith. It is understood by me that the teaching, preaching and sharing of information is based on the Bible and personal knowledge, and will not hold Adonai Ministries accountable, in any manner or level, any claims against the teachings imparted, which may or may not be in consonance to individual religious belief and faith.<br><br>
+      I hereby undertake not to release or distribute any material or information received at the Conference available in the form of text, images, sound, audio, video, software, either in electronic or printable form without prior written approval by an authorized representative from Adonai Ministries and shall accept responsibility and be held liable for any breach thereof.
+    </p>
   </div>
 </ng-template>
-</div>
